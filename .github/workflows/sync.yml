@@ -56,6 +56,7 @@ jobs:
           - Sega_-_SG-1000
           - Sega_-_Saturn
           - Sony_-_PlayStation
+          - Sony_-_PlayStation_2
           - Sony_-_PlayStation_Portable
     steps:
       - name: Skip when filtered out
