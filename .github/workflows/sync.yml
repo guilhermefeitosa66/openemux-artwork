@@ -45,8 +45,10 @@ jobs:
           - Nintendo_-_Nintendo_64
           - Nintendo_-_Nintendo_DS
           - Nintendo_-_Nintendo_Entertainment_System
+          - Nintendo_-_Pokemon_Mini
           - Nintendo_-_Super_Nintendo_Entertainment_System
           - Nintendo_-_Virtual_Boy
+          - Nintendo_-_Wii
           - SNK_-_Neo_Geo_Pocket
           - Sega_-_32X
           - Sega_-_Game_Gear

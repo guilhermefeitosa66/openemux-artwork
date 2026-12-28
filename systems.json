@@ -21,6 +21,7 @@
   "O2": "Magnavox_-_Odyssey2",
   "PCE": "NEC_-_PC_Engine_-_TurboGrafx_16",
   "PCECD": "NEC_-_PC_Engine_CD_-_TurboGrafx-CD",
+  "POKEMINI": "Nintendo_-_Pokemon_Mini",
   "PS": "Sony_-_PlayStation",
   "PS2": "Sony_-_PlayStation_2",
   "PSP": "Sony_-_PlayStation_Portable",
@@ -31,5 +32,6 @@
   "SMS": "Sega_-_Master_System_-_Mark_III",
   "VB": "Nintendo_-_Virtual_Boy",
   "VECTREX": "GCE_-_Vectrex",
+  "WII": "Nintendo_-_Wii",
   "WS": "Bandai_-_WonderSwan"
 }
